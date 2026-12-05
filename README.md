@@ -4,6 +4,8 @@
 
 [⬇️ Download Linux SDK engine](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) · [📚 Developer documentation](https://docs.truverion.tech) · [✉️ SDK and licensing support](mailto:contact@truverion.tech)
 
+[Quick start](#quick-start) · [API reference](#gallery-and-search-api)
+
 ## Demo options
 
 | Demo | Use it to | Local address |
@@ -12,6 +14,13 @@
 | 🔌 **FastAPI** | Enroll photos, manage gallery entries, or submit a probe image for ranked results. | [localhost:8000/docs](http://127.0.0.1:8000/docs) |
 
 ## Quick start
+
+Clone the public demo repository and enter the project directory:
+
+```bash
+git clone https://github.com/Truverion/Truverion-Face-Identification-Demo.git
+cd Truverion-Face-Identification-Demo
+```
 
 1. On Ubuntu 22.04 x86-64, [download the Face Identification SDK engine](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) and extract its `engine/` and `dependency/` folders into the project root.
 2. Follow the [installation and licensing steps](#set-up-on-ubuntu-2204-x86-64), then [configure PostgreSQL and pgvector](#set-up-native-postgresql-and-pgvector).
