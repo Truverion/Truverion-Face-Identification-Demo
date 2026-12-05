@@ -1,4 +1,23 @@
-# Truverion Face Identification Demo
+# Truverion Face Identification SDK Demo
+
+**Linux demo for 1:N face identification.** Enroll reference photos, search the saved gallery with a probe photo, and review ranked matches and similarity scores.
+
+[⬇️ Download Linux SDK engine](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) · [📚 Developer documentation](https://docs.truverion.tech) · [✉️ SDK and licensing support](mailto:contact@truverion.tech)
+
+## Demo options
+
+| Demo | Use it to | Local address |
+| :--- | :--- | :--- |
+| 🖥️ **Streamlit** | Enroll and manage reference photos, then search the saved gallery. | [localhost:8501](http://127.0.0.1:8501) |
+| 🔌 **FastAPI** | Enroll photos, manage gallery entries, or submit a probe image for ranked results. | [localhost:8000/docs](http://127.0.0.1:8000/docs) |
+
+## Quick start
+
+1. On Ubuntu 22.04 x86-64, [download the Face Identification SDK engine](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) and extract its `engine/` and `dependency/` folders into the project root.
+2. Follow the [installation and licensing steps](#set-up-on-ubuntu-2204-x86-64), then [configure PostgreSQL and pgvector](#set-up-native-postgresql-and-pgvector).
+3. [Launch the demos](#launch) with `./run_all.sh`.
+
+## Gallery workflow
 
 Truverion's Linux demo enrolls face embeddings in a persistent PostgreSQL gallery using pgvector.
 The Streamlit UI and FastAPI service share that database. A search extracts
@@ -16,11 +35,7 @@ Re-enroll the original photos in PostgreSQL to populate the new gallery.
 
 ## Set up on Ubuntu 22.04 x86-64
 
-Copy the complete `engine/` and `dependency/` directories from your compatible
-Linux SDK into the project root. The SDK adapter uses Recognito's
-`engine.header.detect_face_api(image)` and its 2048-byte template, interpreted
-as 512 little-endian float32 values. Use the engine and dependency folders
-from the Recognito Face Identification demo.
+[Download the Face Identification SDK engine archive](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) and extract the complete `engine/` and `dependency/` directories into the project root. The SDK adapter calls `engine.header.detect_face_api(image)` and interprets the 2048-byte template as 512 little-endian float32 values. Confirm these paths exist:
 
 ```text
 engine/header.py
