@@ -1,0 +1,218 @@
+<style>
+[data-testid="stHeader"], [data-testid="stToolbar"], [data-testid="stDecoration"],
+[data-testid="stDeployButton"], #MainMenu { display: none !important; }
+
+[data-testid="stAppViewContainer"] { background: #f4f8f6; }
+[data-testid="stMainBlockContainer"], .block-container {
+    max-width: 1180px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stVerticalBlock"][height] {
+    border-radius: 16px;
+}
+.sdk-ready {
+    display: inline-block;
+    padding: .34rem .72rem;
+    border-radius: 100px;
+    color: #125f4c;
+    background: #dff3eb;
+    font-size: .84rem;
+    font-weight: 650;
+}
+.photo-grid, .comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 148px), 1fr));
+    gap: .75rem;
+}
+.comparison-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 550px;
+}
+.probe-preview { width: 100%; max-width: 206px; margin-left: auto; }
+.probe-preview .photo-media { aspect-ratio: 1.15; }
+.probe-preview .photo-label { display: none; }
+.brand-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+}
+.brand-header img { width: min(35%, 164px); height: auto; }
+.brand-header a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .48rem .88rem;
+    border: 1px solid #c6ddd3;
+    border-radius: 10px;
+    background: #fff;
+    color: #125d49;
+    font-size: .84rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+.brand-header a:hover { background: #e9f5ef; border-color: #82b3a2; }
+.brand-header a:focus-visible { outline: 2px solid #187561; outline-offset: 3px; }
+
+.st-key-probe-panel, .st-key-settings-panel {
+    border: 1px solid #dbe9e2 !important;
+    border-radius: 18px !important;
+    background: transparent;
+    box-shadow: 0 2px 5px #153e2f0a, 0 8px 24px #153e2f08;
+    padding: 1.15rem !important;
+}
+.st-key-probe-panel h2, .st-key-settings-panel h2 {
+    color: #15352a;
+    font-size: 1.27rem;
+    letter-spacing: -.015em;
+}
+.st-key-probe-panel .photo-tile { border-color: #dfece6; }
+.st-key-probe-panel .photo-media { background: #edf5f1; min-height: 88px; }
+.st-key-probe-source, .st-key-probe-source [data-testid="stVerticalBlock"] {
+    gap: .5rem;
+}
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] {
+    padding: 0;
+    min-height: 0;
+    height: auto;
+    background: transparent;
+}
+/* Streamlit wraps the native upload button in newer versions. Hide only
+   its instructions and let the button and its wrappers fill the control. */
+.st-key-probe-source [data-testid="stFileUploaderDropzoneInstructions"] { display: none; }
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] div:has(button) { width: 100%; }
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] button,
+.st-key-probe-source [data-testid="stButton"] button,
+.st-key-gallery-upload [data-testid="stFileUploaderDropzone"] button:is([data-testid="stBaseButton-secondary"], [aria-label="Add files"]) {
+    min-height: 44px;
+    border: 1px solid #c6ddd3;
+    border-radius: 10px;
+    background: #f6fbf8;
+    color: #185d4b;
+    font-weight: 650;
+}
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] button {
+    width: 100%;
+    font-size: 0;
+    gap: .45rem;
+}
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] button > * { display: none; }
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] button::before {
+    content: "";
+    width: 17px;
+    height: 17px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23185d4b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] button::after {
+    content: "Upload Image";
+    font-size: .92rem;
+}
+.st-key-probe-source [data-testid="stFileUploaderDropzone"] button:hover,
+.st-key-probe-source [data-testid="stButton"] button:hover,
+.st-key-gallery-upload [data-testid="stFileUploaderDropzone"] button:is([data-testid="stBaseButton-secondary"], [aria-label="Add files"]):hover {
+    background: #e8f4ed;
+    border-color: #8ab5a5;
+    color: #104835;
+}
+.st-key-gallery-upload :is([data-testid="stFileUploaderDeleteBtn"], button[aria-label^="Cancel upload of "], button[aria-label^="Remove "]) {
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    padding: 0;
+    border-radius: 50%;
+    color: #416458;
+}
+.st-key-gallery-upload :is([data-testid="stFileUploaderDeleteBtn"], button[aria-label^="Cancel upload of "], button[aria-label^="Remove "]):hover {
+    background: #e2f0e9;
+    color: #125d49;
+}
+.st-key-settings-panel [data-testid="stWidgetLabel"] p { font-weight: 600; color: #304d41; }
+.st-key-settings-panel [data-testid="stNumberInput"] input,
+.st-key-search-controls [data-testid="stButton"] button { min-height: 44px; }
+.st-key-search-controls [data-testid="stButton"] button {
+    border-radius: 10px;
+    font-weight: 650;
+    box-shadow: 0 2px 5px #175a4030;
+}
+.st-key-search-controls [data-testid="stButton"] button:disabled { box-shadow: none; }
+[data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-probe-panel):has(> [data-testid="stColumn"] .st-key-settings-panel) {
+    align-items: stretch;
+}
+[data-testid="stColumn"]:has(.st-key-probe-panel, .st-key-settings-panel),
+[data-testid="stColumn"] div:has(.st-key-probe-panel, .st-key-settings-panel) {
+    display: flex;
+    flex-direction: column;
+}
+[data-testid="stColumn"] div:has(.st-key-probe-panel, .st-key-settings-panel),
+.st-key-probe-panel, .st-key-settings-panel {
+    flex-grow: 1;
+}
+.st-key-search-controls { margin-top: auto; }
+.st-key-search-controls button p { white-space: nowrap; }
+.photo-tile {
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid #d7e6df;
+    border-radius: 13px;
+    background: #fff;
+}
+.photo-media {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    position: relative;
+    background: #e8f1ed;
+}
+.photo-media img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    min-height: 0;
+}
+.photo-placeholder { padding: .5rem; color: #4e6259; text-align: center; font-size: .8rem; }
+.photo-tile figcaption { padding: .63rem .7rem; }
+.probe-preview figcaption { padding: .35rem .6rem; }
+.probe-preview .photo-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.st-key-probe-panel [data-testid="stHorizontalBlock"] {
+    align-items: stretch;
+}
+.st-key-probe-panel [data-testid="stColumn"] > [data-testid="stVerticalBlock"] {
+    height: 100%;
+}
+[data-testid="stColumn"] > [data-testid="stVerticalBlock"]:has(.st-key-probe-source) { gap: .5rem; }
+.st-key-probe-source,
+[data-testid="stLayoutWrapper"]:has(> .st-key-probe-source) { margin-top: auto; }
+.photo-label, .photo-name { display: block; }
+.photo-label { color: #386957; font-size: .75rem; font-weight: 650; }
+.photo-name { color: #132c23; overflow-wrap: anywhere; font-size: .91rem; font-weight: 650; }
+.photo-score {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem .5rem;
+    align-items: center;
+    margin-top: .45rem;
+    color: #243f33;
+    font-size: .79rem;
+}
+.decision { padding: .13rem .42rem; border-radius: 999px; font-size: .72rem; font-weight: 650; }
+.decision.accepted { background: #dff3e9; color: #11593e; }
+.decision.below { background: #fff0d8; color: #754700; }
+@media (max-width: 520px) {
+    .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .comparison-grid { gap: .5rem; }
+}
+</style>
