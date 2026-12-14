@@ -1,3 +1,5 @@
+<img src="assets/truverion-logo.svg" alt="Truverion" width="240">
+
 # Truverion Face Identification SDK Demo
 
 **Linux demo for 1:N face identification.** Enroll reference photos, search the saved gallery with a probe photo, and review ranked matches and similarity scores.
@@ -149,3 +151,7 @@ similarity scores, and threshold decisions. The threshold defaults to 0.67 and
 the result count defaults to 5. Match counts apply to the returned candidates.
 For a one-off search, include repeated `gallery` fields in the search request.
 That request keeps the original pairwise SDK workflow and has a 64 MiB combined limit.
+
+## Walkthrough
+
+[Implement 1:N face identification](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification)
