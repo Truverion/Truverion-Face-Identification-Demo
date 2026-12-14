@@ -8,7 +8,9 @@ Enroll face images in a persistent gallery and search for ranked candidates in a
 
 **[Truverion-Face-Identification-Demo.zip](https://drive.google.com/file/d/1Lx8XPdmR2ZE8A4GQzOGQ11_yU3cQlr_H/view?usp=sharing)**
 
-Extract the ZIP and follow the setup steps below for Linux.
+This link opens the runnable project ZIP for Linux. GitHub’s **Code → Download ZIP** downloads the README and its images. If Drive asks for access, [contact Truverion](mailto:contact@truverion.tech) with the ZIP filename.
+
+Extract the project ZIP and follow the [setup instructions](#setup).
 
 [Platform guide](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
@@ -67,6 +69,12 @@ Run `./run_all.sh` to start both services. The entry points are `streamlit/app.p
 Enroll reference photos, then submit a probe photo to search the saved gallery. Use `GET /api/gallery` to list entries, `POST /api/gallery` to enroll, and `POST /api/search` to search.
 
 ### Walkthrough
+
+![Workflow diagram showing reference enrollment, probe search, and ranked matches](assets/face-identification-workflow.svg)
+
+1. **Enroll reference photos.** Add clear reference images and confirm they appear in the saved gallery.
+2. **Search with a probe photo.** Upload a new photo to search the enrolled gallery.
+3. **Review ranked matches.** Check the top candidate, similarity score, and threshold decision.
 
 [Follow the 1:N Face Identification walkthrough](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification).
 
