@@ -8,6 +8,10 @@
 
 [Quick start](#quick-start) · [API reference](#gallery-and-search-api)
 
+## Download the demo
+
+[Truverion-Face-Identification-Demo.zip](https://drive.google.com/file/d/1Lx8XPdmR2ZE8A4GQzOGQ11_yU3cQlr_H/view?usp=sharing)
+
 ## Demo options
 
 | Demo | Use it to | Local address |
