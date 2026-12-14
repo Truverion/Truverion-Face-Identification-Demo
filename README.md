@@ -4,11 +4,13 @@
 
 Enroll face images in a persistent gallery and search for ranked candidates in a 1:N workflow.
 
-[GitBook guide](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification) · [Requirements](#requirements) · [Setup](#setup) · [Sample application](#sample-application) · [Contact & Support](#contact--support)
-
 ## Download the demo
 
-[Truverion-Face-Identification-Demo.zip](https://drive.google.com/file/d/1Lx8XPdmR2ZE8A4GQzOGQ11_yU3cQlr_H/view?usp=sharing)
+**[Truverion-Face-Identification-Demo.zip](https://drive.google.com/file/d/1Lx8XPdmR2ZE8A4GQzOGQ11_yU3cQlr_H/view?usp=sharing)**
+
+Extract the ZIP and follow the setup steps below for Linux.
+
+[Platform guide](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification) · [Requirements](#requirements) · [Setup](#setup) · [Walkthrough](#walkthrough) · [Support](#contact--support)
 
 ## Features
 
@@ -38,7 +40,7 @@ chmod +x install.sh run_all.sh
 
 Run the installer as your regular user with sudo available. It creates a project-local `.venv`. Create that environment on the destination device if you move the demo to a new machine.
 
-Use the hardware ID to request an offline license, then save the issued `license.txt` beside `run_all.sh`. For online activation, set `FR_LICENSE_KEY` in the launch terminal. `-h` is also accepted. Run `./run_all.sh --check-sdk` to verify loading and activation.
+Use the hardware ID to request an offline license, then save the issued `license.txt` beside `run_all.sh`. Truverion provides offline licenses for Linux demos. `-h` is also accepted. Run `./run_all.sh --check-sdk` to verify loading and activation.
 
 ### Configure the saved gallery
 
@@ -71,7 +73,7 @@ Enroll reference photos, then submit a probe photo to search the saved gallery. 
 ## Troubleshooting
 
 - **Python cannot start after moving the demo.** Move the copied `.venv` aside and run `./install.sh` in the extracted project on the destination machine.
-- **SDK activation fails.** Confirm the license matches the target device and that the launch terminal has the intended license configuration.
+- **SDK activation fails.** Confirm the license matches the target device and that `license.txt` is beside `run_all.sh`.
 - **Native SDK fails to load.** If OpenVINO reports `file too short` or a library is missing, re-extract the matching SDK on Linux so symbolic links are preserved, then rerun the installer.
 
 ## Contact & Support
