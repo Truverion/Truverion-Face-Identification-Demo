@@ -2,7 +2,7 @@
 
 **Linux demo for 1:N face identification.** Enroll reference photos, search the saved gallery with a probe photo, and review ranked matches and similarity scores.
 
-[⬇️ Download Linux SDK engine](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) · [📚 Developer documentation](https://docs.truverion.tech) · [✉️ SDK and licensing support](mailto:contact@truverion.tech)
+[📚 Developer documentation](https://docs.truverion.tech) · [✉️ SDK and licensing support](mailto:contact@truverion.tech)
 
 [Quick start](#quick-start) · [API reference](#gallery-and-search-api)
 
@@ -22,7 +22,7 @@ git clone https://github.com/Truverion/Truverion-Face-Identification-Demo.git
 cd Truverion-Face-Identification-Demo
 ```
 
-1. On Ubuntu 22.04 x86-64, [download the Face Identification SDK engine](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) and extract its `engine/` and `dependency/` folders into the project root.
+1. On Ubuntu 22.04 x86-64, obtain the Face Identification SDK engine from Truverion and extract its `engine/` and `dependency/` folders into the project root.
 2. Follow the [installation and licensing steps](#set-up-on-ubuntu-2204-x86-64), then [configure PostgreSQL and pgvector](#set-up-native-postgresql-and-pgvector).
 3. [Launch the demos](#launch) with `./run_all.sh`.
 
@@ -44,7 +44,7 @@ Re-enroll the original photos in PostgreSQL to populate the new gallery.
 
 ## Set up on Ubuntu 22.04 x86-64
 
-[Download the Face Identification SDK engine archive](https://drive.google.com/file/d/10e9J85Zj3f7vSru_G_xpwcl0AZzFs0Wy/view?usp=sharing) and extract the complete `engine/` and `dependency/` directories into the project root. The SDK adapter calls `engine.header.detect_face_api(image)` and interprets the 2048-byte template as 512 little-endian float32 values. Confirm these paths exist:
+Obtain the Face Identification SDK engine archive from Truverion and extract the complete `engine/` and `dependency/` directories into the project root. The SDK adapter calls `engine.header.detect_face_api(image)` and interprets the 2048-byte template as 512 little-endian float32 values. Confirm these paths exist:
 
 ```text
 engine/header.py
