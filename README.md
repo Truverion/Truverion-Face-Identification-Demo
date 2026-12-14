@@ -80,10 +80,20 @@ Enroll reference photos, then submit a probe photo to search the saved gallery. 
 
 Contact us for SDK access, offline licensing, or Linux integration help.
 
-<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/email.svg" width="18" height="18" alt="">&nbsp; **Email** [contact@truverion.tech](mailto:contact@truverion.tech)  
-<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/whatsapp.svg" width="18" height="18" alt="">&nbsp; **WhatsApp** [+1 (706) 254-1372](https://wa.me/17062541372)  
-<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/telegram.svg" width="18" height="18" alt="">&nbsp; **Telegram** [@truverion](https://t.me/truverion)
+<p>
+  <a href="mailto:contact@truverion.tech"><img src="https://api.iconify.design/material-symbols/mail-rounded.svg?color=%23526473" width="22" height="22" alt="Email">&nbsp; contact@truverion.tech</a><br>
+  <a href="https://wa.me/17062541372"><img src="https://api.iconify.design/logos/whatsapp-icon.svg" width="22" height="22" alt="WhatsApp">&nbsp; +1 (706) 254-1372</a><br>
+  <a href="https://t.me/truverion"><img src="https://api.iconify.design/logos/telegram.svg" width="22" height="22" alt="Telegram">&nbsp; @truverion</a>
+</p>
 
 [Demo documentation](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification) · [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
 
-<img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/website.svg" width="18" height="18" alt="">&nbsp; [Website](https://truverion.tech) · <img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/linkedin.svg" width="18" height="18" alt="">&nbsp; [LinkedIn](https://www.linkedin.com/company/truverion) · <img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/facebook.svg" width="18" height="18" alt="">&nbsp; [Facebook](https://www.facebook.com/share/1FbpXN8z6x/) · <img src="https://raw.githubusercontent.com/Truverion/Truverion-Face-Android-Demo/e74c1b44a332b7e7c030c1c26a53f0254d658169/assets/contact/x.svg" width="18" height="18" alt="">&nbsp; [X](https://x.com/Truverion)
+<p>
+  <a href="https://truverion.tech"><img src="https://api.iconify.design/lucide/globe.svg?color=%23338473" width="23" height="23" alt="Truverion website"></a>
+  &ensp;
+  <a href="https://www.linkedin.com/company/truverion"><img src="https://api.iconify.design/devicon/linkedin.svg" width="23" height="23" alt="Truverion on LinkedIn"></a>
+  &ensp;
+  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="https://api.iconify.design/logos/facebook.svg" width="23" height="23" alt="Truverion on Facebook"></a>
+  &ensp;
+  <a href="https://x.com/Truverion"><img src="https://api.iconify.design/fa6-brands/square-x-twitter.svg" width="23" height="23" alt="Truverion on X"></a>
+</p>
