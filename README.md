@@ -78,34 +78,12 @@ Enroll reference photos, then submit a probe photo to search the saved gallery. 
 
 ## Contact & Support
 
-### 📘 Truverion Product Documentation
+Contact us for SDK access, offline licensing, or Linux integration help.
 
-<p>
-  <a href="https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification"><img src="assets/readme/product-documentation.svg" width="64" height="64" alt="Open the Truverion GitBook guide"></a>
-</p>
+**Email** [contact@truverion.tech](mailto:contact@truverion.tech)  
+**WhatsApp** [+1 (706) 254-1372](https://wa.me/17062541372)  
+**Telegram** [@truverion](https://t.me/truverion)
 
-### 🌐 Visit [Truverion](https://truverion.tech)
+[Demo documentation](https://docs.truverion.tech/build-a-workflow/implement-1-n-face-identification) · [Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
 
-<p>
-  <a href="https://truverion.tech"><img src="assets/contact/website-circle.svg" width="32" height="32" alt="Truverion Website"></a>
-  &ensp;
-  <a href="https://www.linkedin.com/company/truverion"><img src="assets/contact/linkedin-circle.svg" width="32" height="32" alt="Truverion LinkedIn"></a>
-  &ensp;
-  <a href="https://www.facebook.com/share/1FbpXN8z6x/"><img src="assets/contact/facebook-circle.svg" width="32" height="32" alt="Truverion Facebook"></a>
-  &ensp;
-  <a href="https://x.com/Truverion"><img src="assets/contact/x-circle.svg" width="32" height="32" alt="Truverion X"></a>
-</p>
-
-### ✉️ Contact us
-
-Contact Truverion for SDK access, offline licensing, or Linux deployment support.
-
-<p>
-  <a href="mailto:contact@truverion.tech"><img src="https://img.shields.io/static/v1?label=Email&amp;message=contact%40truverion.tech&amp;logo=maildotru&amp;style=flat&amp;labelColor=343840&amp;color=17658F&amp;logoColor=white" height="20" alt="Email: contact@truverion.tech"></a>
-  &ensp;
-  <a href="https://wa.me/17062541372"><img src="https://img.shields.io/static/v1?label=WhatsApp&amp;message=%2B1%20%28706%29%20254-1372&amp;logo=whatsapp&amp;style=flat&amp;labelColor=343840&amp;color=17658F&amp;logoColor=white" height="20" alt="WhatsApp: +1 (706) 254-1372"></a>
-  &ensp;
-  <a href="https://t.me/truverion"><img src="https://img.shields.io/static/v1?label=Telegram&amp;message=%40truverion&amp;logo=telegram&amp;style=flat&amp;labelColor=343840&amp;color=17658F&amp;logoColor=white" height="20" alt="Telegram: @truverion"></a>
-</p>
-
-[Support request guide](https://docs.truverion.tech/resources-and-support/contact-and-support)
+[Website](https://truverion.tech) · [LinkedIn](https://www.linkedin.com/company/truverion) · [Facebook](https://www.facebook.com/share/1FbpXN8z6x/) · [X](https://x.com/Truverion)
